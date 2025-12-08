@@ -19,8 +19,6 @@ Generating insights for decision-making
 
 This README is designed to be simple, clear, and recruiter-friendly.
 
-2️⃣ Dataset
-
 Source: (Mention source: Kaggle / Provided dataset)
 
 Format: CSV
@@ -35,14 +33,13 @@ Index(['customer_id', 'age', 'gender', 'item_purchased', 'category',
        'payment_method', 'frequency_of_purchases'],
       dtype='object')
 
-3️⃣ Tools & Technologies Used
 Tool / Technology	Purpose
 Python (Pandas, NumPy, Matplotlib, Seaborn)	Data loading, EDA, Cleaning
 Jupyter Notebook / VS Code	Development environment
 MySQL Server	Running SQL queries for analysis
 Power BI	Dashboard building & visualization
 GitHub	Project version control & sharing
-4️⃣ Project Steps
+ Project Steps
  Step 1: Load Dataset in Python
 
 Imported libraries: pandas, numpy
@@ -98,7 +95,7 @@ Revenue by age group
 
 Added slicers for dynamic filtering (Category, gender, etc.)
 
-5️⃣ Dashboards (Power BI)
+ Dashboards (Power BI)
 
 Your dashboard includes:
 
@@ -109,7 +106,7 @@ Bar graphs (Sales by category)
 
 Slicers for interactive filtering
 
-6️⃣ How to Run This Project
+ How to Run This Project
 🔹 Prerequisites
 
 Python installed
